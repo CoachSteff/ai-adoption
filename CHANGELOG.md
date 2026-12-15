@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.3] - 2026-12-15
+
+### Fixed
+
+- The site builds again: the workflows use Node.js 20 and `engines.node` asks for 20 or later, as Docusaurus requires (B-005).
+
 ## [1.1.2] - 2026-12-15
 
 ### Security
@@ -143,5 +149,6 @@ Each release will document:
 
 ---
 
-[Unreleased]: https://github.com/CoachSteff/ai-adoption/compare/v1.1.2...HEAD
+[Unreleased]: https://github.com/CoachSteff/ai-adoption/compare/v1.1.3...HEAD
+[1.1.3]: https://github.com/CoachSteff/ai-adoption/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/CoachSteff/ai-adoption/releases/tag/v1.1.2

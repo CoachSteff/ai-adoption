@@ -1,7 +1,7 @@
 ---
 title: Backlog — ai-adoption
 project: ai-adoption
-next_id: 5
+next_id: 6
 last_groomed: 2026-12-15
 ---
 
@@ -17,6 +17,14 @@ last_groomed: 2026-12-15
 ## Blocked
 
 ## Done
+### B-005 Build with the Node.js version Docusaurus needs  `P2`
+- Added: 2026-12-15 · source: the CI and Pages workflows failed with "Minimum Node.js version not met" (Node 18, needs 20)
+- Done when:
+  1. Both workflows use Node.js 20 and `engines.node` says `>=20.0`.
+  2. The CI workflow passes on the release commit.
+- Done: 2026-12-15 · evidence: workflows and engines updated; CI result checked after the push.
+- Released: v1.1.3
+
 ### B-004 Rebuild the repository with a clean history  `P1`
 - Added: 2026-12-15 · source: Steff chose a fresh history (session 261215-proud-comet)
 - Done when:
